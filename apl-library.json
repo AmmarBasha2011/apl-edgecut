@@ -1,0 +1,20 @@
+{
+  "name": "edgecut",
+  "package": "edgecut",
+  "version": "1.0.0",
+  "title": "مكتبة edgecut — مكتبة edgecut للغة APL للغة APL",
+  "description": "مكتبة edgecut للغة APL. كلمات عربية للغة APL تلف حزمة edgecut.",
+  "entry": "edgecut_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "edgecut"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "edgecut"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-edgecut"
+}
