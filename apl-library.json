@@ -3,7 +3,7 @@
  "package": "edgecut",
  "version": "1.0.0",
  "title": "مكتبة edgecut للغة APL",
- "description": "مكتبة edgecut للغة APL. كلمات عربية للغة APL تلف حزمة edgecut.",
+ "description": "قصّ مقاطع H.264 وHEVC بدقة الإطار بأسماء عربية: قراءة الأوقات وتخطيط القصّ.",
  "entry": "edgecut_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
